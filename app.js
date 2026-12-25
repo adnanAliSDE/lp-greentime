@@ -169,10 +169,9 @@ if (carousel && track && slides.length) {
     if (deltaX < -threshold) goToSlide(currentIndex + 1)
     isPointerDown = false
   })
-
+  
   carousel.addEventListener('pointerleave', () => {
     isPointerDown = false
   })
-
   updateCarousel()
 }
